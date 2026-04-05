@@ -1,0 +1,39 @@
+.cart-container {
+  background: white;
+  padding: 15px;
+  border-radius: 5px;
+}
+
+.cart-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.cart-table th,
+.cart-table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+.cart-table th {
+  background: #eee;
+}
+
+.qty-input {
+  width: 50px;
+  text-align: center;
+}
+
+.remove-btn {
+  background: red;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.total {
+  text-align: right;
+  margin-top: 10px;
+}
